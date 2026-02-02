@@ -1,0 +1,56 @@
+<head>
+    <link rel='stylesheet' href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header class="top-bar">
+       <div class="social-icons">
+            <p>Sabor Casero</p>
+            <a href="#"><img src="https://img.icons8.com/color/48/000000/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="https://img.icons8.com/color/48/000000/instagram.png" alt="Instagram"></a>
+            <a href="#"><img src="https://img.icons8.com/color/48/000000/twitter.png" alt="Twitter"></a>
+        </div>
+    </header>
+
+    <h1>Sabor Casero</h1>
+    <p>Comida tradicional con el auténtico sabor de casa.</p>
+
+    <h2>Nuestro Menú</h2>
+    <ul class="menu">
+        <!-- Cada plato -->
+        <li class="plato"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d" alt="Lomo Saltado"><h3>Lomo Saltado</h3></li>
+        <li class="plato"><img src="https://images.unsplash.com/photo-1625944525903-9f6b8f8e7f5a" alt="Ají de Gallina"><h3>Ají de Gallina</h3></li>
+        <li class="plato"><img src="https://images.unsplash.com/photo-1617191519002-1d4aefc7cdb7" alt="Causa Limeña"><h3>Causa Limeña</h3></li>
+        <li class="plato"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950" alt="Arroz con Pollo"><h3>Arroz con Pollo</h3></li>
+        <li class="plato"><img src="https://images.unsplash.com/photo-1598515213692-1d4a5f5c6f1d" alt="Tallarin Saltado"><h3>Tallarín Saltado</h3></li>
+        <li class="plato"><img src="https://images.unsplash.com/photo-1625944526157-9c3e5d6a7a7b" alt="Papa a la Huancaína"><h3>Papa a la Huancaína</h3></li>
+        <li class="plato"><img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Anticuchos"><h3>Anticuchos</h3></li>
+        <li class="plato"><img src="https://images.unsplash.com/photo-1613145997980-cc0b7f1c4c59" alt="Rocoto Relleno"><h3>Rocoto Relleno</h3></li>
+        <li class="plato"><img src="https://images.unsplash.com/photo-1625944526285-9e5b9b6a7b8c" alt="Seco de Carne"><h3>Seco de Carne</h3></li>
+        <li class="plato"><img src="https://images.unsplash.com/photo-1604909053193-9f6f2f2a3f0a" alt="Arroz Chaufa"><h3>Arroz Chaufa</h3></li>
+    </ul>
+
+    <h2> Reservar Mesa </h2>
+    <form id='formReserva' class="contenedor">
+        <input type="text" id="nombre" placeholder="Aqui tu nombre" required>
+        <input type="cel" id="telefono" placeholder="Telefono" required>
+        <input type="date" id='fecha' required>
+        <input type="time" id='hora' required>
+        <input type="number" id="personas" placeholder=" Numero de personas" min="1" required>
+
+        <button type="submit"> Reservar al azar </button>
+        <button type="submit"> Elejir mesa </button>
+    </form>
+
+    <p id="mensaje"></p>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+
+    <div id="chat-boton">💬</div>
+    <div id="chat-ventana" class="oculto">
+
+    </div>
+
+</body>
