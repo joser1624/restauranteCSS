@@ -1,0 +1,22 @@
+<head>
+    <link rel='stylesheet' href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <h2> Reservar Mesa </h2>
+        <form id='formReserva' class="contenedor">
+            <input type="text" id="nombre" placeholder="Aqui tu nombre" required>
+            <input type="cel" id="telefono" placeholder="Telefono" required>
+            <input type="date" id='fecha' required>
+            <input type="time" id='hora' required>
+            <input type="number" id="personas" placeholder=" Numero de personas" min="1" required>
+
+            <button type="submit"> Reservar al azar </button>
+            <button type="submit"> Elejir mesa </button>
+        </form>
+
+        <p id="mensaje"></p>
+        <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+        <script src="script.js"></script>
+    </body>
