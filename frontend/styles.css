@@ -8,15 +8,17 @@ body {
   text-align: center;
 }
 
-
+body header p {
+  color:rgb(180, 126, 9)
+}
 /* Barra superior */
 .top-bar {
   background: linear-gradient(90deg, #202021, #344e41);
-  padding: 5px 30px;
+  padding: 0px 30px;
   box-shadow: 0 6px 15px rgba(0,0,0,0.25);
   display: flex;              /* activa modo flexible */   
   justify-content: space-between; /* texto a la izquierda, íconos a la derecha */
-  align-items: center;        /* los pone en la MISMA LÍNEA vertical */
+  align-items: center;        /* los pone en la MISM vertical */
 }
 
 
@@ -30,7 +32,6 @@ body {
 }
 .social {
   display: flex;
-  align-items: center;
 }
 .social-icons {
   display: flex;
@@ -54,7 +55,7 @@ body {
 /* Títulos */
 h1 {
   font-size: 46px;
-  color: #7b2d26; /* terracota oscuro */
+  color: rgb(65, 47, 4); /* terracota oscuro */
   margin-bottom: 10px;
   letter-spacing: 1px;
 }
@@ -133,24 +134,6 @@ input {
   font-size: 16px;
   margin-bottom: 10px;
 }
-
-<<<<<<< HEAD
-/* Barra superior */
-.top-bar {
-
-  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
-  display: flex;              /* activa modo flexible */   
-  justify-content: space-between; /* texto a la izquierda, íconos a la derecha */
-  align-items: center;        /* los pone en la MISMA LÍNEA vertical */
-}
-=======
->>>>>>> develop
-
-
-
-
-
-
 
 
 /* Mensajes */
@@ -340,94 +323,4 @@ input {
 
 .reserva-btn:hover {
   background: #e6b86a;
-}
-
-
-/* footer */
-/* ===== FOOTER GENERAL ===== */
-.footer {
-  background: #0e0e0e;
-  color: #ddd;
-  padding-top: 50px;
-  font-family: 'Segoe UI', sans-serif;
-}
-
-.footer-contenido {
-  width: 90%;
-  margin: auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 40px;
-  padding-bottom: 40px;
-}
-
-.footer-col h3,
-.logo-footer {
-  color: #fff;
-  margin-bottom: 15px;
-}
-
-.logo-footer {
-  color: #e10600;
-  font-size: 22px;
-  letter-spacing: 2px;
-}
-
-.footer-col p,
-.footer-col li {
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.footer-col ul {
-  list-style: none;
-  padding: 0;
-}
-
-.footer-col ul li {
-  margin-bottom: 8px;
-}
-
-.footer-col a {
-  text-decoration: none;
-  color: #bbb;
-  transition: 0.3s;
-}
-
-.footer-col a:hover {
-  color: #e10600;
-}
-
-.redes a {
-  display: inline-block;
-  margin-right: 10px;
-  font-size: 13px;
-}
-
-/* ===== BARRA INFERIOR ===== */
-.footer-bottom {
-  background: #000;
-  text-align: center;
-  padding: 15px;
-  font-size: 13px;
-  border-top: 1px solid #222;
-}
-
-/* ===== BOTÓN WHATSAPP ===== */
-.whatsapp {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  background: #25d366;
-  color: white;
-  font-size: 28px;
-  padding: 12px 16px;
-  border-radius: 50%;
-  text-decoration: none;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-  transition: 0.3s;
-}
-
-.whatsapp:hover {
-  transform: scale(1.1);
 }
