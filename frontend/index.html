@@ -1,7 +1,7 @@
 <head>
     <link rel='stylesheet' href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
-
+    <title>MIPAGINA</title>
 </head>
 
 <body>
@@ -13,7 +13,17 @@
             <a href="#"><img src="https://img.icons8.com/color/48/000000/twitter.png" alt="Twitter"></a>
         </div>
     </header>
-
+    <nav class='menu-principal'>
+        <ul>
+            <li><a href='carta.html'> Nuestra carta </a></li>
+            <li><a href='carta.html'> Te brindamos </a></li>
+            <li><a href='carta.html'> Sedes </a></li>
+            <li><a href='carta.html'> Galeria </a></li>
+            <li><a href='carta.html'> Historia </a></li>
+            <li><a href='carta.html'> Contacto </a></li>
+            <li><a href='reservas.html' class="reserva-btn">Reservaciones </a></li>
+        </ul>
+    </nav>
     <h1>Sabor Casero</h1>
     <p>Comida tradicional con el auténtico sabor de casa.</p>
 
@@ -32,21 +42,6 @@
         <li class="plato"><img src="https://images.unsplash.com/photo-1604909053193-9f6f2f2a3f0a" alt="Arroz Chaufa"><h3>Arroz Chaufa</h3></li>
     </ul>
 
-    <h2> Reservar Mesa </h2>
-    <form id='formReserva' class="contenedor">
-        <input type="text" id="nombre" placeholder="Aqui tu nombre" required>
-        <input type="cel" id="telefono" placeholder="Telefono" required>
-        <input type="date" id='fecha' required>
-        <input type="time" id='hora' required>
-        <input type="number" id="personas" placeholder=" Numero de personas" min="1" required>
-
-        <button type="submit"> Reservar al azar </button>
-        <button type="submit"> Elejir mesa </button>
-    </form>
-
-    <p id="mensaje"></p>
-    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-    <script src="script.js"></script>
 
     <div id="chat-boton">💬</div>
     <div id="chat-ventana" class="oculto">

@@ -106,7 +106,7 @@ input {
 
 /* Barra superior */
 .top-bar {
-  background: linear-gradient(90deg, #3a5a40, #344e41);
+  background: linear-gradient(90deg, #d4b909, #48b815);
   padding: 12px 25px;
   box-shadow: 0 6px 15px rgba(0,0,0,0.25);
   display: flex;              /* activa modo flexible */   
@@ -271,4 +271,54 @@ input {
     text-shadow: 0.5px 0.5px 1.5px rgba(120, 85, 20, 0.25);
 
     margin: 0;
+}
+
+/* ESTO AUMENTE EL DIA 4 DE FEBRERO */
+/*########################################################*/
+.menu-principal {
+  position: sticky;   /* Hace que se quede visible al hacer scroll */
+  top: 0;             /* Se pega arriba cuando llegas a él */
+  background: linear-gradient(to right, #ce0909, #bfa514) ;
+  z-index: 999;       /* Evita que otros elementos lo tapen */
+  box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+}
+
+.menu-principal ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.menu-principal li {
+  margin: 0;
+}
+
+.menu-principal a {
+  display: block;
+  padding: 15px 18px;
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.menu-principal a:hover {
+  background: #c59d5f;
+  color: black;
+}
+
+/* Botón especial de Reservaciones */
+.reserva-btn {
+  background: #c59d5f;
+  color: rgb(172, 42, 42) !important;
+  font-weight: bold;
+  border-radius: 4px;
+  margin-left: 8px;
+}
+
+.reserva-btn:hover {
+  background: #e6b86a;
 }
