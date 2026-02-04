@@ -119,7 +119,7 @@ input {
 .top-bar a img {
   width: 35px;
   transition: transform 0.2s ease, opacity 0.2s ease;
-}t 
+}
 .top-bar a img:hover {
   transform: scale(1.4);
 }
