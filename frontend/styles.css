@@ -4,7 +4,7 @@ body {
   background:url("https://images.unsplash.com/photo-1498654896293-37aacf113fd9");
   background-size: cover;
   background-position: center;
-  background-attachment: scroll;
+  background-attachment: fixed;
   text-align: center;
 }
 
