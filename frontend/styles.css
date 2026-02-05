@@ -47,6 +47,7 @@ body {
   margin-bottom: 10px;
   letter-spacing: 1px;
   font-weight: 700;
+  font-family:'italic';
 }
 body p {
   font-size: 25px;
@@ -552,4 +553,53 @@ button {
   font-size: 16px;
   cursor: pointer;
   border-radius: 5px;
+}
+
+
+/*MAPA*/
+/* BOTÓN MAPA */
+#mapa-boton {
+  position: fixed;
+  bottom: 90px;   /* encima del chatbot */
+  right: 20px;
+
+  width: 55px;
+  height: 55px;
+
+  background: #e74c3c;
+  color: white;
+
+  border-radius: 50%;
+  font-size: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+
+  z-index: 999;
+}
+
+/* VENTANA MAPA */
+#mapa-ventana {
+  position: fixed;
+  bottom: 160px;
+  right: 20px;
+
+  width: 320px;
+  background: white;
+
+  border-radius: 10px;
+  padding: 10px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+
+  z-index: 999;
+}
+
+/* OCULTO */
+.oculto {
+  display: none;
 }

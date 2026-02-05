@@ -133,3 +133,5 @@ function sumarHoras(hora, duracion) {
 
   return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`;
 }
+
+

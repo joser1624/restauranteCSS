@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Reservar Mesa</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <h2> Ingresa a tu cuenta </h2>
+    <form id="cuenta_id" class="contenedor">
+                
+        <input
+            type="number" 
+            id="DNI" 
+            name="DNI"
+            placeholder="Ingresa tu DNI" 
+            min="1" 
+            required
+        >
+        
+        <input
+            type="email"
+            id="correo"
+            name="correo"
+            placeholder="Ingresa tu correo"
+            required
+        >
+
+        <div class="password-box">
+
+            <input
+                type="password"
+                id="clave"
+                name="clave"
+                placeholder="Ingresa tu clave"
+                required
+            >
+
+            <span id="toggleClave">👀</span>
+
+        </div>
+
+       <button type="submit" name="accion" value="azar">
+        Ingresar
+       </button>
+       
+    </form>
+    
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const form = document.getElementById("cuenta_id");
+
+            form.addEventListener("submit", function (e) {
+
+                e.preventDefault(); // Evita que se recargue la página
+
+                // Obtener valores
+                const dni = document.getElementById("DNI").value;
+                const correo = document.getElementById("correo").value;
+                const clave = document.getElementById("clave").value;
+
+                // Validar
+                if (dni === "" || correo === "" || clave === "") {
+                alert("Completa todos los campos");
+                return;
+                }
+
+                // Mostrar datos (prueba)
+                console.log("DNI:", dni);
+                console.log("Correo:", correo);
+                console.log("Clave:", clave);
+
+                // Simulación de login (por ahora)
+                if (dni === "12345678" && clave === "1234") {
+                alert("✅ Bienvenido");
+                window.location.href = "inicio.html"; // Redirige
+                } else {
+                alert("❌ Datos incorrectos");
+            }
+
+        });
+
+        });
+
+
+    </script>
+
+    <script>
+        const claveInput = document.getElementById("clave");
+        const toggle = document.getElementById("toggleClave");
+
+        toggle.addEventListener("click", function () {
+
+        if (claveInput.type === "password") {
+            claveInput.type = "text";   // Mostrar
+            toggle.textContent = "🙈";
+        } else {
+            claveInput.type = "password"; // Ocultar
+            toggle.textContent = "👀";
+        }
+
+        });
+
+    </script>
+    <link rel='stylesheet' href="styles.css">
+</body>
