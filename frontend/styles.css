@@ -1,85 +1,51 @@
 /* Imagen de fondo */
 body {
   margin: 0;
-  background: url(https://png.pngtree.com/thumb_back/fh260/background/20240425/pngtree-top-desk-with-blur-restaurant-background-wooden-table-image_15665383.jpg);
+  background: url("https://wallpapers.com/images/hd/festive-table-filled-with-dish-for-lunch-darndmdoqegc07we.jpg ");
   background-size: cover;
   background-position: center;
-<<<<<<< HEAD
   background-attachment: fixed;
-=======
-  background-attachment: scroll;
-  text-align: center;
->>>>>>> 750568088936f9a7cbcfab3f4c042f15a5492f4d
+  text-align:center;
 }
 
 /* encabezado */
 .top-bar {
-<<<<<<< HEAD
-  background: linear-gradient(90deg, #202021, #344e41);
-=======
   background: linear-gradient(90deg, #471416, #510707);
-  padding: 0px 30px;
-  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+  padding: 0px 80px;
   display: flex;              /* activa modo flexible */   
   justify-content: space-between; /* texto a la izquierda, íconos a la derecha */
   align-items: center;        /* los pone en la MISM vertical */
-  font-family: "Times New Roman", Times, serif;
 }
-
-
-/* Íconos redes y letras del top-bar*/
-.top-bar a img {
-  width: 35px;
-  transition: transform 0.2s ease, opacity 0.2s ease;
-}
-.top-bar a img:hover {
-  transform: scale(1.4);
-}
-
 .top-bar p {
   font-style: italic;
-  /*font-family: 'Marcellus', serif;*/
-  font-size: 15px;
+  font-size: 16px;
   letter-spacing: 1px;
   color: #f5f5f5;
-  transition: opacity 0.3s ease, transform 0.3s ease;
-}
-
-.social {
->>>>>>> 750568088936f9a7cbcfab3f4c042f15a5492f4d
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0px 80px;
-}
-.Top-bar p {
-  font-size: 18px;
-  margin: 0;
-  color: #decccc; 
-  font-style: italic;
+  margin:0;
 }
 .social-icons a {
   margin-left: 13px;
   display: inline-block;
-  transition: transform 0.3s ease;
+  transition: transform 0.4s ease;
 }
 /*crecimiento al tocar el icono*/
 .social-icons a:hover {
-  transform: scale(1.3);
+  transform: scale(1.4);
 }
 /* tamaño de íconos */
 .social-icons img {
   width: 30px;
   height: 30px;
 }
+
 /* Títulos y texto */
-h1 {
-  font-size: 56px;
-  color: rgb(65, 6, 10); /* terracota oscuro */
+ h1 {
+  font-size: 70px;
+  color: #2a200b;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
   margin-bottom: 10px;
   letter-spacing: 1px;
-  text-align: center;
-  font-family: italic;
+  font-weight: 700;
 }
 body p {
   font-size: 25px;
@@ -455,9 +421,6 @@ input {
 
 .whatsapp:hover {
   transform: scale(1.1);
-<<<<<<< HEAD
-}
-=======
 } 
 
 
@@ -562,7 +525,6 @@ input {
 /* FONDO PRINCIPAL ESTILOS*/
 .hero {
   height: 100vh;
-  background-image: url('img/fondo1.jpg');
   background-size: cover;
   background-position: center;
   display: flex;
@@ -577,6 +539,7 @@ input {
   border-radius: 10px;
   text-align: center;
   color: white;
+  font-family:'Silent script',;
 }
 
 button {
@@ -589,4 +552,3 @@ button {
   cursor: pointer;
   border-radius: 5px;
 }
->>>>>>> 750568088936f9a7cbcfab3f4c042f15a5492f4d
