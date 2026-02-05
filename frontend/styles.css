@@ -424,6 +424,7 @@ input {
 .whatsapp:hover {
   transform: scale(1.1);
 } 
+<<<<<<< HEAD
 
 
 /* EFECTO CARRUCEL DE LOS PLATILLOS*/
@@ -554,3 +555,5 @@ button {
   cursor: pointer;
   border-radius: 5px;
 }
+=======
+>>>>>>> b1b86ec2f9b2f6ad32e67a4f839d2f5fd2a6c208
