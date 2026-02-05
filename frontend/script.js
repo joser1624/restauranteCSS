@@ -1,93 +1,135 @@
-// ================= BOTÓN RESERVA =================
-const boton = document.getElementById('btnContacto');
-const mensaje = document.getElementById('mensaje');
+/* ================= SISTEMA DE RESERVAS ================= */
 
-if (boton) {
-  boton.addEventListener('click', function(){ 
-      boton.style.background='blue';
-      boton.style.color='white';
-      boton.disabled = true;
-      boton.innerHTML = 'Reservando... <span class="spinner"></span>';
+document.addEventListener("DOMContentLoaded", () => {
 
-      setTimeout(function () {
-        boton.textContent = "Ya lo reservaste";
-        boton.style.background = "green";
-        boton.style.color = "white";
+  const form = document.getElementById("formReserva");
+  const mensaje = document.getElementById("mensaje");
 
-        mensaje.textContent = "Reserva confirmada 🎉";
+  if (!form) return;
+
+  // ENVÍO DE FORMULARIO
+  form.addEventListener("submit", async (e) => {
+
+    e.preventDefault();
+
+    // Datos
+    const nombreCliente = document.getElementById("nombre").value;
+    const telefono = document.getElementById("telefono").value;
+    const fecha = document.getElementById("fecha").value;
+    const inicio = document.getElementById("inicio").value;
+    const final = document.getElementById("final").value;
+    const personas = document.getElementById("personas").value;
+
+    // Validación básica
+    if (!inicio) {
+      mensaje.textContent = "Selecciona una hora";
+      mensaje.style.color = "red";
+      return;
+    }
+
+    // Mesa (mejor forma)
+    const botonPulsado = e.submitter.value;
+    let idMesa = 1;
+
+    if (botonPulsado === "azar") {
+
+      idMesa = Math.floor(Math.random() * 10) + 1;
+
+    } else {
+
+      idMesa = Number(prompt("Ingresa el número de mesa (1-10):"));
+
+      if (isNaN(idMesa) || idMesa < 1 || idMesa > 10) {
+
+        mensaje.textContent = "Número de mesa inválido";
+        mensaje.style.color = "red";
+        return;
+      }
+    }
+
+    // Objeto backend
+    const reserva = {
+
+      restauranteId: 1,
+      idMesa: idMesa,
+      nombreCliente: nombreCliente,
+      fecha: fecha,
+      inicio: inicio,
+      final: final,
+      personas: Number(personas),
+      telefonoCliente: telefono // opcional si backend lo soporta
+    };
+
+    // Enviar
+    mensaje.textContent = "⏳ Enviando reserva...";
+    mensaje.style.color = "black";
+
+    try {
+
+      const response = await fetch(
+        "http://192.168.1.29:3000/api/reservaciones",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(reserva)
+        }
+      );
+
+      const data = await response.json();
+
+      if (response.ok) {
+
+        mensaje.textContent =
+        `✅ Mesa #${data.mesa_id} reservada para ${data.personas} personas
+el ${data.fecha.split("T")[0]} de ${data.hora_inicio} a ${data.hora_final}`;
+
         mensaje.style.color = "green";
 
         if (typeof confetti === "function") {
+
           confetti({
-            particleCount: 150,
+            particleCount: 80,
             spread: 70,
             origin: { y: 0.6 }
           });
         }
-      }, 1000);
-  });
-}
 
+        form.reset();
 
-// ================= FORMULARIO RESERVA =================
-const form = document.getElementById("formReserva");
+      } else {
 
-if (form) {
-  form.addEventListener("submit", function(event) {
-    event.preventDefault();
+        mensaje.textContent =
+          data.error || "Error al crear la reserva";
 
-    const datosReserva = {
-      nombre: document.getElementById("nombre").value,
-      telefono: document.getElementById("telefono").value,
-      fecha: document.getElementById("fecha").value,
-      hora: document.getElementById("hora").value,
-      personas: document.getElementById("personas").value
-    };
-
-    mensaje.textContent = "⏳ Enviando reserva...";
-    mensaje.style.color = "black";
-
-    fetch("http://localhost:3000/reservas", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(datosReserva)
-    })
-    .then(res => res.json())
-    .then(data => {
-      mensaje.textContent = "✅ " + data.mensaje;
-      mensaje.style.color = "green";
-
-      if (typeof confetti === "function") {
-        confetti({
-          particleCount: 150,
-          spread: 70,
-          origin: { y: 0.6 }
-        });
+        mensaje.style.color = "red";
       }
 
-      form.reset();
-    })
-    .catch(() => {
-      mensaje.textContent = "❌ Error al enviar reserva";
+    } catch (err) {
+
+      console.error(err);
+
+      mensaje.textContent =
+        "No se pudo conectar al servidor";
+
       mensaje.style.color = "red";
-    });
+    }
+
   });
-};
 
-document.addEventListener("DOMContentLoaded", function () {
-  const hero = document.getElementById("hero");
-  const boton = document.getElementById("cambiarFondo");
-
-  const fondos = [
-    "img/fondo1.jpg",
-    "img/fondo2.jpg",
-    "img/fondo3.jpg"
-  ];
-
-  let index = 0;
-
-  boton.addEventListener("click", function () {
-    index = (index + 1) % fondos.length;
-    hero.style.backgroundImage = `url('${fondos[index]}')`;
-  });
 });
+
+
+/* ================= UTILIDAD ================= */
+
+function sumarHoras(hora, duracion) {
+
+  let [h, m] = hora.split(":").map(Number);
+
+  h += duracion;
+
+  if (h >= 24) h -= 24;
+
+  return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`;
+}
