@@ -48,6 +48,7 @@ body {
   margin-bottom: 10px;
   letter-spacing: 1px;
   font-weight: 700;
+  font-family:'italic';
 }
 .hero p {
   font-size: 25px;
