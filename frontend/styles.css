@@ -1,21 +1,22 @@
 /* =====================================================
    CONFIGURACIÓN GENERAL
-===================================================== */
+   ===================================================== */
 
 body {
-  margin: 0;
+  margin: 0; /* Elimina márgenes por defecto */
   background: url(https://kosmosperu.com/cdn/shop/articles/web_kosmosperu_Mesa_de_trabajo_1_copia_60.png?v=1741957900&width=1920);
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  text-align: center;
-  font-family: 'Marcellus', serif;
+  background-size: cover;           /* Ajusta la imagen al contenedor */
+  background-position: center;      /* Centra la imagen */
+  background-attachment: fixed;     /* Hace que la imagen sea fija al hacer scroll */
+  text-align: center;               /* Centra el texto global */
+  font-family: 'Marcellus', serif; /* Fuente principal */
+  overflow-x: hidden;               /* Evita scroll horizontal */
 }
 
 
 /* =====================================================
    HEADER - BARRA SUPERIOR
-===================================================== */
+   ===================================================== */
 
 .top-bar {
   background: linear-gradient(90deg, #471416, #510707);
@@ -34,7 +35,6 @@ body {
 }
 
 /* Redes sociales */
-
 .social-icons a {
   margin-left: 13px;
   display: inline-block;
@@ -53,10 +53,10 @@ body {
 
 /* =====================================================
    MENÚ PRINCIPAL
-===================================================== */
+   ===================================================== */
 
 .menu-principal {
-  position: sticky;
+  position: sticky; /* Se queda visible al hacer scroll */
   top: 0;
   background: linear-gradient(to right, #ce0909, #bfa514);
   z-index: 999;
@@ -86,8 +86,7 @@ body {
   color: black;
 }
 
-/* Botón especial */
-
+/* Botón especial de reserva */
 .reserva-btn {
   background: #c59d5f;
   color: rgb(172, 42, 42) !important;
@@ -103,7 +102,7 @@ body {
 
 /* =====================================================
    SECCIÓN HERO (PORTADA)
-===================================================== */
+   ===================================================== */
 
 .hero {
   height: 100vh;
@@ -121,7 +120,6 @@ body {
 }
 
 /* Título principal */
-
 h1 {
   font-size: 70px;
   color: #1e0101;
@@ -143,7 +141,7 @@ h1 {
 
 /* =====================================================
    TÍTULOS GENERALES
-===================================================== */
+   ===================================================== */
 
 h2 {
   background-color: #f3c053;
@@ -163,7 +161,7 @@ h3 {
 
 /* =====================================================
    SECCIONES DESTACADAS (PROMOS / PLATOS / TRABAJADORES)
-===================================================== */
+   ===================================================== */
 
 .seccion-destacada,
 .seccion-destacada-promos,
@@ -175,39 +173,21 @@ h3 {
   gap: 40px;
 }
 
-/* Fondos */
-
-.seccion-destacada {
-  background: rgba(114,151,206,0.6);
-}
-
-.seccion-destacada-promos {
-  background: rgba(166,179,139,0.6);
-}
-
-.seccion-destacada-trab {
-  background: rgba(199,153,180,0.6);
-}
+/* Fondos por sección */
+.seccion-destacada { background: rgba(114,151,206,0.6); }
+.seccion-destacada-promos { background: rgba(166,179,139,0.6); }
+.seccion-destacada-trab { background: rgba(199,153,180,0.6); }
 
 /* Texto interno */
+.info-platos, .info-promos, .info-trab { flex: 1; }
 
-.info-platos,
-.info-promos,
-.info-trab {
-  flex: 1;
-}
-
-.info-platos h2,
-.info-promos h2,
-.info-trab h2 {
+.info-platos h2, .info-promos h2, .info-trab h2 {
   font-size: 42px;
   margin-bottom: 15px;
   color: #7a2d0c;
 }
 
-.info-platos p,
-.info-promos p,
-.info-trab p {
+.info-platos p, .info-promos p, .info-trab p {
   font-size: 18px;
   line-height: 1.6;
 }
@@ -215,7 +195,7 @@ h3 {
 
 /* =====================================================
    CARRUSEL
-===================================================== */
+   ===================================================== */
 
 .carrusel {
   flex: 1;
@@ -234,27 +214,24 @@ h3 {
   transition: opacity 1s ease;
 }
 
-.slide.active {
-  opacity: 1;
-}
+.slide.active { opacity: 1; }
 
 
 /* =====================================================
    FORMULARIOS (LOGIN / RESERVAS)
-===================================================== */
+   ===================================================== */
 
 .contenedor {
   background: rgba(255,255,255,0.75);
   max-width: 500px;
-  margin: 100px auto;
+  margin: 50px auto; /* Ajustado para quitar hueco final */
   padding: 40px;
   border-radius: 30px;
   box-shadow: 0 20px 40px rgba(0,0,0,0.5);
   border: 3px solid rgba(0,0,0,0.2);
 }
 
-/* Inputs */
-
+/* Inputs de formulario */
 input {
   padding: 12px;
   border-radius: 10px;
@@ -264,9 +241,7 @@ input {
   width: 100%;
 }
 
-
-/* Botones */
-
+/* Botones de formulario */
 button {
   background: linear-gradient(180deg, #609c5f, #23482a);
   color: white;
@@ -279,18 +254,10 @@ button {
   transition: 0.3s;
 }
 
-button:hover {
-  transform: scale(1.05);
-}
+button:hover { transform: scale(1.05); }
+button:disabled { opacity: 0.7; cursor: not-allowed; }
 
-button:disabled {
-  opacity: 0.7;
-  cursor: not-allowed;
-}
-
-
-/* Mensajes */
-
+/* Mensajes de formulario */
 #mensaje {
   margin-top: 18px;
   font-weight: bold;
@@ -300,29 +267,23 @@ button:disabled {
 
 /* =====================================================
    BOTÓN MAPA
-===================================================== */
+   ===================================================== */
 
 #mapa-boton {
   position: fixed;
   bottom: 90px;
   right: 20px;
-
   width: 55px;
   height: 55px;
-
   background: #e74c3c;
   color: white;
-
   border-radius: 50%;
   font-size: 24px;
-
   display: flex;
   justify-content: center;
   align-items: center;
-
   cursor: pointer;
   box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-
   z-index: 999;
 }
 
@@ -330,50 +291,40 @@ button:disabled {
   position: fixed;
   bottom: 160px;
   right: 20px;
-
   width: 320px;
   background: white;
-
   border-radius: 10px;
   padding: 10px;
-
   box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-
   z-index: 999;
 }
 
 
 /* =====================================================
    CHATBOT
-===================================================== */
+   ===================================================== */
 
 #chat-boton {
   position: fixed;
   bottom: 20px;
   right: 20px;
-
   background: #0bce53;
   color: white;
-
   width: 60px;
   height: 60px;
-
   border-radius: 50%;
   font-size: 28px;
-
   display: flex;
   justify-content: center;
   align-items: center;
-
   cursor: pointer;
-
   box-shadow: 0 4px 10px rgba(0,0,0,0.3);
 }
 
 
 /* =====================================================
    FOOTER
-===================================================== */
+   ===================================================== */
 
 .footer {
   background: #0e0e0e;
@@ -384,19 +335,14 @@ button:disabled {
 .footer-contenido {
   width: 90%;
   margin: auto;
-
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
   gap: 40px;
-
   padding-bottom: 40px;
 }
 
 .footer-col h3,
-.logo-footer {
-  color: white;
-  margin-bottom: 15px;
-}
+.logo-footer { color: white; margin-bottom: 15px; }
 
 .logo-footer {
   color: #e10600;
@@ -405,16 +351,9 @@ button:disabled {
 }
 
 .footer-col p,
-.footer-col li {
-  font-size: 14px;
-  line-height: 1.6;
-  text-align: left;
-}
+.footer-col li { font-size: 14px; line-height: 1.6; text-align: left; }
 
-.footer-col ul {
-  list-style: none;
-  padding: 0;
-}
+.footer-col ul { list-style: none; padding: 0; }
 
 .footer-col a {
   text-decoration: none;
@@ -422,9 +361,7 @@ button:disabled {
   transition: 0.3s;
 }
 
-.footer-col a:hover {
-  color: #e10600;
-}
+.footer-col a:hover { color: #e10600; }
 
 .footer-bottom {
   background: black;
@@ -437,35 +374,26 @@ button:disabled {
 
 /* =====================================================
    WHATSAPP
-===================================================== */
+   ===================================================== */
 
 .whatsapp {
   position: fixed;
   right: 20px;
   bottom: 20px;
-
   background: #25d366;
   color: white;
-
   font-size: 28px;
-
   padding: 12px 16px;
   border-radius: 50%;
-
   text-decoration: none;
-
   box-shadow: 0 4px 10px rgba(0,0,0,0.3);
 }
 
-.whatsapp:hover {
-  transform: scale(1.1);
-}
+.whatsapp:hover { transform: scale(1.1); }
 
 
 /* =====================================================
    UTILIDADES
-===================================================== */
+   ===================================================== */
 
-.oculto {
-  display: none;
-}
+.oculto { display: none; }
