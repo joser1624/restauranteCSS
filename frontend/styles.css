@@ -1,276 +1,65 @@
-/* Imagen de fondo */
+/* =====================================================
+   CONFIGURACIÓN GENERAL
+===================================================== */
+
 body {
   margin: 0;
   background: url(https://kosmosperu.com/cdn/shop/articles/web_kosmosperu_Mesa_de_trabajo_1_copia_60.png?v=1741957900&width=1920);
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
-  text-align:center;
   text-align: center;
+  font-family: 'Marcellus', serif;
 }
 
-/* encabezado */
+
+/* =====================================================
+   HEADER - BARRA SUPERIOR
+===================================================== */
+
 .top-bar {
   background: linear-gradient(90deg, #471416, #510707);
-  padding: 0px 80px;
-  display: flex;              /* activa modo flexible */   
-  justify-content: space-between; /* texto a la izquierda, íconos a la derecha */
-  align-items: center;        /* los pone en la MISM vertical */
+  padding: 0 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
+
 .top-bar p {
   font-style: italic;
   font-size: 16px;
   letter-spacing: 1px;
   color: #f5f5f5;
-  margin:0;
+  margin: 0;
 }
+
+/* Redes sociales */
+
 .social-icons a {
   margin-left: 13px;
   display: inline-block;
   transition: transform 0.4s ease;
 }
-/*crecimiento al tocar el icono*/
+
 .social-icons a:hover {
   transform: scale(1.4);
 }
-/* tamaño de íconos */
+
 .social-icons img {
   width: 30px;
   height: 30px;
 }
 
-/* Títulos y texto */
- h1 {
-  font-style: italic;
-  font-size: 70px;
-  color: #1e0101;
-  text-shadow: 2px 2px 6px rgb(0, 0, 0);
-  margin-bottom: 10px;
-  letter-spacing: 1px;
-  font-weight: 700;
-  font-family:'italic';
-}
-.hero p {
-  font-size: 25px;
-  background: linear-gradient(to right, rgba(255, 127, 95, 0.542), rgba(254, 180, 123, 0.63));
-  border-radius: 10px;
-  color: rgb(65, 6, 10);
-  font-style: italic;
-  text-align:center;
-}
 
-h2 {
-  background-color:#f3c053;
-  margin-top: 28px;
-  color: #3e2723;
-  border-bottom: 3px solid #c46a2d; /* color arcilla */
-  display: inline-block;
-  padding-bottom: 6px;
-  text-align:center;
-}
-h3 {
-    padding: 12px;
-    margin: 0;
-    font-size: 18px;
-}
-/* Tarjeta principal */
-.contenedor {
-  background:#fffefebc;
-  max-width: 500px;
-  margin: 100px auto;
-  padding: 40px;
-  border-radius: 30px;
-  box-shadow: 0 20px 105px rgba(0, 0, 0, 0.747);
-  border: 5px solid rgba(17, 16, 15, 0.2);
-}
+/* =====================================================
+   MENÚ PRINCIPAL
+===================================================== */
 
-/* Texto */
-footer div p {
-  font-size: 17px;
-  color: #f07d7d;
-  text-align:center;
-}
-
-/* Botón principal */
-button {
-  background: linear-gradient(180deg, #609c5f, #23482a);
-  color: white;
-  border: none;
-  padding: 14px 24px;
-  font-size: 17px;
-  border-radius: 12px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  margin-top: 22px;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
-}
-
-button:hover {
-  transform: translateY(-2px) scale(1.06);
-  box-shadow: 0 12px 22px rgba(0,0,0,0.3);
-}
-
-button:disabled {
-  opacity: 0.7;
-  cursor: not-allowed;
-}
-
-/* Inputs */
-input {
-  padding: 12px;
-  border-radius: 10px;
-  border: 1px solid #b08968;
-  font-size: 16px;
-  margin-bottom: 10px;
-}
-
-
-/* Mensajes */
-#mensaje {
-  margin-top: 18px;
-  font-weight: bold;
-  font-size: 18px;
-  color: #2d6a4f;
-}
-
-/* Spinner */
-.spinner {
-  width: 16px;
-  height: 16px;
-  border: 3px solid white;
-  border-top: 3px solid transparent;
-  border-radius: 50%;
-  display: inline-block;
-  margin-left: 8px;
-  animation: girar 0.8s linear infinite;
-  vertical-align: middle;
-}
-
-@keyframes girar {
-  to {
-    transform: rotate(360deg);
-  }
-}
-.menu {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-    padding: 0;
-    list-style: none;
-}
-
-.plato {
-    background: white;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    text-align: center;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.plato:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
-}
-
-.plato img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-}
-
-.plato h3 {
-    padding: 12px;
-    margin: 0;
-    font-size: 18px;
-}
-
-#chat-boton {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background: #0bce53;
-    color: white;
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 28px;
-    cursor: pointer;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-}
-
-
-#chat-ventana {
-    position: fixed;
-    bottom: 80px;
-    right: 20px;
-    width: 300px;
-    height: 400px;
-    background-color: #fff;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    display: none;
-    z-index: 1001;
-}
-
-#chat-ventana .cerrar {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    cursor: pointer;
-    font-size: 20px;
-}
-#chat-header {
-    background: #ff6b6b;
-    color: white;
-    padding: 10px;
-    font-weight: bold;
-    text-align: center;
-}
-
-#chat-mensajes {
-    flex: 1;
-    padding: 10px;
-    overflow-y: auto;
-    font-size: 14px;
-}
-
-#chat-input {
-    border: none;
-    border-top: 0.3px solid #dab11c;
-    padding: 10px;
-    outline: none;
-}
-.horario {
-    display: inline;
-    margin: 0 5px;
- }
- 
-.script-horario {
-    font-family: 'Marcellus', serif;
-    font-size: 18px;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    text-align: center;
-
-    color: #D8A24A; /* dorado claro como el texto del diseño */
-
-    /* sombra cálida muy sutil para profundidad */
-    text-shadow: 0.5px 0.5px 1.5px rgba(120, 85, 20, 0.25);
-
-    margin: 0;
-}
-
-/* ESTO AUMENTE EL DIA 4 DE FEBRERO */
-/*########################################################*/
 .menu-principal {
-  position: sticky;   /* Hace que se quede visible al hacer scroll */
-  top: 0;             /* Se pega arriba cuando llegas a él */
-  background: linear-gradient(to right, #ce0909, #bfa514) ;
-  z-index: 999;       /* Evita que otros elementos lo tapen */
+  position: sticky;
+  top: 0;
+  background: linear-gradient(to right, #ce0909, #bfa514);
+  z-index: 999;
   box-shadow: 0 3px 8px rgba(0,0,0,0.4);
 }
 
@@ -283,17 +72,13 @@ input {
   flex-wrap: wrap;
 }
 
-.menu-principal li {
-  margin: 0;
-}
-
 .menu-principal a {
   display: block;
   padding: 15px 18px;
   text-decoration: none;
   color: white;
   font-size: 16px;
-  transition: background 0.3s ease, color 0.3s ease;
+  transition: 0.3s;
 }
 
 .menu-principal a:hover {
@@ -301,7 +86,8 @@ input {
   color: black;
 }
 
-/* Botón especial de Reservaciones */
+/* Botón especial */
+
 .reserva-btn {
   background: #c59d5f;
   color: rgb(172, 42, 42) !important;
@@ -315,26 +101,300 @@ input {
 }
 
 
-/* ===== FOOTER GENERAL ===== */
+/* =====================================================
+   SECCIÓN HERO (PORTADA)
+===================================================== */
+
+.hero {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Título principal */
+
+h1 {
+  font-size: 70px;
+  color: #1e0101;
+  text-shadow: 2px 2px 6px black;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.hero p {
+  font-size: 25px;
+  background: linear-gradient(to right, rgba(255,127,95,0.5), rgba(254,180,123,0.6));
+  border-radius: 10px;
+  color: #41060a;
+  font-style: italic;
+}
+
+
+/* =====================================================
+   TÍTULOS GENERALES
+===================================================== */
+
+h2 {
+  background-color: #f3c053;
+  margin-top: 28px;
+  color: #3e2723;
+  border-bottom: 3px solid #c46a2d;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+h3 {
+  padding: 12px;
+  margin: 0;
+  font-size: 18px;
+}
+
+
+/* =====================================================
+   SECCIONES DESTACADAS (PROMOS / PLATOS / TRABAJADORES)
+===================================================== */
+
+.seccion-destacada,
+.seccion-destacada-promos,
+.seccion-destacada-trab {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+/* Fondos */
+
+.seccion-destacada {
+  background: rgba(114,151,206,0.6);
+}
+
+.seccion-destacada-promos {
+  background: rgba(166,179,139,0.6);
+}
+
+.seccion-destacada-trab {
+  background: rgba(199,153,180,0.6);
+}
+
+/* Texto interno */
+
+.info-platos,
+.info-promos,
+.info-trab {
+  flex: 1;
+}
+
+.info-platos h2,
+.info-promos h2,
+.info-trab h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  color: #7a2d0c;
+}
+
+.info-platos p,
+.info-promos p,
+.info-trab p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   CARRUSEL
+===================================================== */
+
+.carrusel {
+  flex: 1;
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+
+/* =====================================================
+   FORMULARIOS (LOGIN / RESERVAS)
+===================================================== */
+
+.contenedor {
+  background: rgba(255,255,255,0.75);
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+  border: 3px solid rgba(0,0,0,0.2);
+}
+
+/* Inputs */
+
+input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #b08968;
+  font-size: 16px;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+
+/* Botones */
+
+button {
+  background: linear-gradient(180deg, #609c5f, #23482a);
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  font-size: 17px;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 22px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+
+/* Mensajes */
+
+#mensaje {
+  margin-top: 18px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+
+/* =====================================================
+   BOTÓN MAPA
+===================================================== */
+
+#mapa-boton {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+
+  width: 55px;
+  height: 55px;
+
+  background: #e74c3c;
+  color: white;
+
+  border-radius: 50%;
+  font-size: 24px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+
+  z-index: 999;
+}
+
+#mapa-ventana {
+  position: fixed;
+  bottom: 160px;
+  right: 20px;
+
+  width: 320px;
+  background: white;
+
+  border-radius: 10px;
+  padding: 10px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+
+  z-index: 999;
+}
+
+
+/* =====================================================
+   CHATBOT
+===================================================== */
+
+#chat-boton {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  background: #0bce53;
+  color: white;
+
+  width: 60px;
+  height: 60px;
+
+  border-radius: 50%;
+  font-size: 28px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
 .footer {
   background: #0e0e0e;
   color: #ddd;
   padding-top: 50px;
-  font-family: 'Segoe UI', sans-serif;
 }
 
 .footer-contenido {
   width: 90%;
   margin: auto;
+
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
   gap: 40px;
+
   padding-bottom: 40px;
 }
 
 .footer-col h3,
 .logo-footer {
-  color: #fff;
+  color: white;
   margin-bottom: 15px;
 }
 
@@ -348,16 +408,12 @@ input {
 .footer-col li {
   font-size: 14px;
   line-height: 1.6;
-  text-align:left;
+  text-align: left;
 }
 
 .footer-col ul {
   list-style: none;
   padding: 0;
-}
-
-.footer-col ul li {
-  margin-bottom: 8px;
 }
 
 .footer-col a {
@@ -370,155 +426,46 @@ input {
   color: #e10600;
 }
 
-.redes a {
-  display: inline-block;
-  margin-right: 10px;
-  font-size: 13px;
-}
-
-/* ===== BARRA INFERIOR ===== */
 .footer-bottom {
-  background: #000;
+  background: black;
   text-align: center;
   padding: 15px;
   font-size: 13px;
   border-top: 1px solid #222;
 }
 
-/* ===== BOTÓN WHATSAPP ===== */
+
+/* =====================================================
+   WHATSAPP
+===================================================== */
+
 .whatsapp {
   position: fixed;
   right: 20px;
   bottom: 20px;
+
   background: #25d366;
   color: white;
+
   font-size: 28px;
+
   padding: 12px 16px;
   border-radius: 50%;
+
   text-decoration: none;
+
   box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-  transition: 0.3s;
 }
 
 .whatsapp:hover {
   transform: scale(1.1);
-} 
-
-
-/* EFECTO CARRUCEL DE LOS PLATILLOS*/
-.seccion-destacada {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 60px 10%;
-  background: rgba(114, 151, 206, 0.6);
-  gap: 40px;
 }
 
-.info-platos {
-  flex: 1;
-}
 
-.info-platos h2 {
-  font-size: 42px;
-  margin-bottom: 15px;
-  color: #7a2d0c;
-}
+/* =====================================================
+   UTILIDADES
+===================================================== */
 
-.info-platos p {
-  font-size: 18px;
-  line-height: 1.6;
-}
-
-/*efecto carrucel de las promociones*/
-.seccion-destacada-promos {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 60px 10%;
-  background: rgba(166, 179, 139, 0.6);
-  gap: 40px;
-}
-
-.info-promos {
-  flex: 1;
-}
-
-.info-promos h2 {
-  font-size: 42px;
-  margin-bottom: 15px;
-  color: #7a2d0c;
-}
-
-.info-promos p {
-  font-size: 18px;
-  line-height: 1.6;
-}
-
-/*efecto carrucel de los TRABAJADORES*/
-.seccion-destacada-trab {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 60px 10%;
-  background: rgba(199, 153, 180, 0.6);
-  gap: 40px;
-}
-
-.info-trab {
-  flex: 1;
-}
-
-.info-trab h2 {
-  font-size: 42px;
-  margin-bottom: 15px;
-  color: #7a2d0c;
-}
-
-.info-trab p {
-  font-size: 18px;
-  line-height: 1.6;
-}
-
-        /*CARRUSEL DE TODOS LOS BLOQUES */
-.carrusel {
-  flex: 1;
-  position: relative;
-  height: 300px;
-  overflow: hidden;
-  border-radius: 15px;
-}
-
-/*deslizamiento*/
-.slide {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0;
-  transition: opacity 1s ease-in-out;
-}
-
-.slide.active {
-  opacity: 1;
-}
-
-/* FONDO PRINCIPAL ESTILOS*/
-.hero {
-  height: 100vh;
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  transition: background-image 0.6s ease-in-out;
-}
-
-.overlay {
-
-  padding: 40px;
-  border-radius: 10px;
-  text-align: center;
-  color: white;
-  font-family:'italic';
+.oculto {
+  display: none;
 }

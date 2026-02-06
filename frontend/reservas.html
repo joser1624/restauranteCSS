@@ -2,79 +2,103 @@
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8">
-  <title>Reservar Mesa</title>
+    <!-- Configuración de codificación de caracteres -->
+    <meta charset="UTF-8">
 
-  <link rel="stylesheet" href="styles.css">
+    <!-- Título de la página que aparece en la pestaña del navegador -->
+    <title>Reservar Mesa</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+    <!-- Estilos CSS principales del sitio -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Fuente externa Marcellus para títulos y textos destacados -->
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-  <h2>Reservar Mesa</h2>
+    <!-- ================= TÍTULO PRINCIPAL ================= -->
+    <h2>Reservar Mesa</h2>
 
-  <form id="formReserva" class="contenedor">
+    <!-- ================= FORMULARIO DE RESERVAS ================= -->
+    <form id="formReserva" class="contenedor">
 
-    <input 
-      type="text" 
-      id="nombre" 
-      name="nombre"
-      placeholder="Aquí tu nombre" 
-      required
-    >
+        <!-- Campo de texto para el nombre del cliente -->
+        <input 
+            type="text" 
+            id="nombre" 
+            name="nombre"
+            placeholder="Aquí tu nombre" 
+            required
+        >
 
-    <input 
-      type="tel" 
-      id="telefono" 
-      name="telefono"
-      placeholder="Teléfono" 
-      required
-    >
+        <!-- Campo de teléfono -->
+        <input 
+            type="tel" 
+            id="telefono" 
+            name="telefono"
+            placeholder="Teléfono" 
+            required
+        >
 
-    <input 
-      type="date" 
-      id="fecha" 
-      name="fecha"
-      required
-    >
+        <!-- Selección de fecha de reserva -->
+        <p>Fecha de reserva:</p>
+        <input 
+            type="date" 
+            id="fecha" 
+            name="fecha"
+            required
+        >
 
-    <!-- Hora de inicio -->
-    <input 
-      type="time" 
-      id="inicio" 
-      name="inicio"
-      required
-    >
-    <input 
-      type="time" 
-      id="final" 
-      name="final"
-      required
-    >
-    <input 
-      type="number" 
-      id="personas" 
-      name="personas"
-      placeholder="Número de personas" 
-      min="1" 
-      required
-    >
+        <!-- Selección de hora de inicio de la reserva -->
+        <p>Desde:</p>
+        <input 
+            type="time" 
+            id="inicio" 
+            name="inicio"
+            required
+        >
 
-    <button type="submit" name="accion" value="azar">
-      Reservar al azar
-    </button>
+        <!-- Selección de hora de finalización de la reserva -->
+        <p>Hasta:</p>
+        <input 
+            type="time" 
+            id="final" 
+            name="final"
+            required
+        >
 
-    <button type="submit" name="accion" value="elegir">
-      Elegir mesa
-    </button>
+        <!-- Número de personas para la reserva -->
+        <input 
+            type="number" 
+            id="personas" 
+            name="personas"
+            placeholder="Número de personas" 
+            min="1" 
+            required
+        >
 
-  </form>
+        <!-- Botón para reservar una mesa aleatoria -->
+        <button type="submit" name="accion" value="azar">
+            Reservar al azar
+        </button>
 
-  <p id="mensaje"></p>
+        <!-- Botón para elegir una mesa específica -->
+        <button type="submit" name="accion" value="elegir">
+            Elegir mesa
+        </button>
 
-  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-  <script src="script.js"></script>
+    </form>
+
+    <!-- Mensaje de confirmación o error (será manejado por JS) -->
+    <p id="mensaje"></p>
+
+    <!-- ================= SCRIPTS ================= -->
+    <!-- Biblioteca externa para efectos de confeti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Script principal del formulario y lógica de reservas -->
+    <script src="script.js"></script>
 
 </body>
 </html>
