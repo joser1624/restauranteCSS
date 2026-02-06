@@ -5,102 +5,78 @@
     <!-- Configuración de codificación de caracteres -->
     <meta charset="UTF-8">
 
-    <!-- Título de la página que aparece en la pestaña del navegador -->
+    <!-- Título de la página -->
     <title>Reservar Mesa</title>
 
-    <!-- Estilos CSS principales del sitio -->
+    <!-- Estilos CSS -->
     <link rel="stylesheet" href="styles.css">
 
-    <!-- Fuente externa Marcellus para títulos y textos destacados -->
+    <!-- Fuente externa -->
     <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- ================= TÍTULO PRINCIPAL ================= -->
+    <!-- ================= TÍTULO ================= -->
     <h2>Reservar Mesa</h2>
 
-    <!-- ================= FORMULARIO DE RESERVAS ================= -->
-    <form id="formReserva" class="contenedor">
+    <!-- ===== CONTENEDOR GENERAL ===== -->
+    <div class="layout-reserva">
 
-        <!-- Campo de texto para el nombre del cliente -->
-        <input 
-            type="text" 
-            id="nombre" 
-            name="nombre"
-            placeholder="Aquí tu nombre" 
-            required
-        >
+        <!-- ===== FORMULARIO ===== -->
+        <form id="formReserva" class="contenedor">
 
-        <!-- Campo de teléfono -->
-        <input 
-            type="tel" 
-            id="telefono" 
-            name="telefono"
-            placeholder="Teléfono" 
-            required
-        >
+            <input 
+                type="text" 
+                id="nombre" 
+                name="nombre"
+                placeholder="Aquí tu nombre" 
+                required
+            >
 
-        <!-- Selección de fecha de reserva -->
-        <p>Fecha de reserva:</p>
-        <input 
-            type="date" 
-            id="fecha" 
-            name="fecha"
-            required
-        >
+            <input 
+                type="tel" 
+                id="telefono" 
+                name="telefono"
+                placeholder="Teléfono" 
+                required
+            >
 
-        <!-- Selección de hora de inicio de la reserva -->
-        <p>Desde:</p>
-        <input 
-            type="time" 
-            id="inicio" 
-            name="inicio"
-            required
-        >
+            <p>Fecha de reserva:</p>
+            <input 
+                type="date" 
+                id="fecha" 
+                name="fecha"
+                required
+            >
 
-        <!-- Selección de hora de finalización de la reserva -->
-        <p>Hasta:</p>
-        <input 
-            type="time" 
-            id="final" 
-            name="final"
-            required
-        >
+            <p>Desde:</p>
+            <input 
+                type="time" 
+                id="inicio" 
+                name="inicio"
+                required
+            >
 
-        <!-- Número de personas para la reserva -->
-        <input 
-            type="number" 
-            id="personas" 
-            name="personas"
-            placeholder="Número de personas" 
-            min="1" 
-            required
-        >
+            <p>Hasta:</p>
+            <input 
+                type="time" 
+                id="final" 
+                name="final"
+                required
+            >
 
-        <!-- Botón para reservar una mesa aleatoria -->
-        <button type="submit" name="accion" value="azar">
-            Reservar al azar
-        </button>
+            <input 
+                type="number" 
+                id="personas" 
+                name="personas"
+                placeholder="Número de personas" 
+                min="1" 
+                required
+            >
 
-        <!-- Botón para elegir una mesa específica -->
-        <button type="submit" name="accion" value="elegir">
-            Elegir mesa
-        </button>
+            <button type="submit" name="accion" value="azar">
+                Reservar al azar
+            </button>
 
-    </form>
-
-    <img src="img/mesas.png">
-
-    <!-- Mensaje de confirmación o error (será manejado por JS) -->
-    <p id="mensaje"></p>
-
-    <!-- ================= SCRIPTS ================= -->
-    <!-- Biblioteca externa para efectos de confeti -->
-    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-
-    <!-- Script principal del formulario y lógica de reservas -->
-    <script src="script.js"></script>
-
-</body>
-</html>
+            <button type=
